@@ -111,3 +111,5 @@ The application starts with sample data so the analytics can be demonstrated imm
 5. Check S108: CGPA 7.4, coding 78, 2 skills – demonstrates rejection under the exception policy.
 6. Add a student with invalid CGPA such as 11 – demonstrates validation.
 7. Run Skill Gap Analysis for a Java Developer.
+8.there is eligibilty criteria for company specific placement listing
+
