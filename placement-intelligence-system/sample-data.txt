@@ -1,0 +1,8 @@
+S101 | Rahul | CSE | 8.7 | 90 | 85 | 88 | 92 | Java,SQL,Spring Boot
+S102 | Priya | IT | 9.1 | 95 | 90 | 91 | 96 | Java,Python,SQL,Git,Spring Boot
+S103 | Anil | ECE | 7.2 | 85 | 70 | 72 | 88 | Java,SQL,Git,Python
+S104 | Neha | CSE | 6.8 | 90 | 82 | 80 | 90 | Java,SQL,Git
+S105 | Kiran | IT | 8.2 | 70 | 68 | 72 | 80 | Java,HTML
+S106 | Arjun | CSE | 7.8 | 78 | 76 | 80 | 84 | Java,SQL,Git,REST API
+S107 | Meena | ECE | 8.0 | 82 | 79 | 81 | 90 | Python,SQL,Git
+S108 | Vikram | IT | 7.4 | 78 | 80 | 76 | 85 | Java,SQL
